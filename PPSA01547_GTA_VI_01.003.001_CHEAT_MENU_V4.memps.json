@@ -1,0 +1,55 @@
+{
+  "format": "memps",
+  "format_version": 1,
+  "game": "GTA_VI_01.003.001_CHEAT_MENU_V4",
+  "title_id": "PPSA01547",
+  "game_version": "01.003.001",
+  "note": "by un4ckn0wl3z",
+  "made_with": "memps 0.13.0",
+  "values": [],
+  "places": {
+    "way": "[eboot.bin+ADCF0E0]+40",
+    "size": 64,
+    "code": "53554881ec880000004889fb4889f5488b85e0f0dc0a4885c00f84d900000048894424404883bd20e50c0b000f84c6000000f30f104304f30f104b14488d851088ec08ffd0f30f114424600fbf433cc1e005f30f2ac0f30f584330f30f114424500fbf433ec1e005f30f2ac0f30f584334f30f114424548b43384889442458488d44244048890424488d85d0d32d054889442408488d85f0c43b044889442410488d85102a0000488944241864488b042500000000f68096fbffff01753a488b9888fbffff488d8df0e40c0b48898888fbffffbf06000000488d8580285b00ffd064488b04250000000048899888fbffffb801000000eb0231c04881c4880000005d5bc3",
+    "xyz": 48,
+    "grid": 60,
+    "cell": 32,
+    "name": "AI: Teleport over the game's own queue",
+    "version": "01.003.001",
+    "saved": []
+  },
+  "patches": [
+    {
+      "name": "กระสุนไม่จำกัด",
+      "kind": "hook",
+      "at": "eboot.bin+252CC59",
+      "was": "e832160000",
+      "now": "e903aaffff",
+      "parts": "2527661:cccccccccccccccccccccccc:4c3b25787a8a08e984680000,252DEF1:cccccccccccccccccccccc:0f840f8f0000e9058f0000,2536E01:cccccccccccccccccccc:e88a74ffffe9535effff"
+    },
+    {
+      "name": "อมตะ",
+      "kind": "hook",
+      "at": "eboot.bin+1FACBA0",
+      "was": "554889e54156",
+      "now": "e94cdb030090",
+      "parts": "1FEA6F1:cccccccccccccccccccc:c5f82e4750e916030000,1FEAA11:cccccccccccccccccccccc:0f832b330000e9f5290000,1FED411:cccccccccccccccccccccccccccccc:488b05c81cde084885c0e941010000,1FED561:cccccccccccccccccccccccccc:0f84db0700005756e943010000,1FED6B1:cccccccccccccccccccccc:8bb89c000000e945010000,1FED801:cccccccccccccccccccccccccccccc:e82a2e3efe5e5f4885c0e941010000,1FED951:cccccccccccccccccccccccccccccc:0f84eb030000488b4020e941010000,1FEDAA1:cccccccccccccccccccccccccccc:4885c00f8498020000e942010000,1FEDBF1:cccccccccccccccccccccccccccccc:483b78680f8547010000e941010000,1FEDD41:cccccccccccccccccccccccc:c3554889e54156e959eefbff"
+    },
+    {
+      "name": "Stamina ไม่จำกัด",
+      "kind": "hook",
+      "at": "eboot.bin+2F55090",
+      "was": "554889e54157",
+      "now": "e93cc4ffff90",
+      "parts": "2F514D1:cccccccccccccccccccccc:c5f97ec085c0e965390000,2F54E41:cccccccccccccccccccccccccccccc:0f89f1740000488b4708e941080000,2F55691:cccccccccccccccccccc:24f04885c0e966120000,2F56901:cccccccccccccccccccccc:0f84315a0000e9f5400000,2F5AA01:cccccccccccccccccccccccc:483b05d846e707e924190000,2F5C331:cccccccccccccccccccccccccc:0f8501000000c355e973340000,2F5F7B1:cccccccccccccccccccc:4889e54157e9db58ffff"
+    },
+    {
+      "name": "Dead Eye ไม่จำกัด",
+      "kind": "hook",
+      "at": "eboot.bin+1FABBF0",
+      "was": "554889e54157",
+      "now": "e9dc80ffff90",
+      "parts": "1FA3CD1:cccccccccccccccccccccc:c5f97ec085c0e945050000,1FA4221:cccccccccccccccccccccc:0f89c1680200e9557c0000,1FABE81:cccccccccccccccccccccccccccccc:488b055832e2084885c0e9f1100100,1FBCF81:cccccccccccccccccccccccc:0f8461db000057e9b42f0000,1FBFF41:cccccccccccccccccccccc:8bb89c000000e9e559fdff,1F95931:cccccccccccccccccccccccccccc:e8bac038fe5f4885c0e932260000,1F97F71:cccccccccccccccccccccccc:0f84712b030057e934270000,1F9A6B1:cccccccccccccccccccccccccc:4883ef08483b7870e9d36a0200,1FC1191:cccccccccccccccccccccccccccccc:0f844f990000483b7878e9e10b0000,1FC1D81:cccccccccccccccccccccccc:0f845f8d00005fe9548d0000,1FCAAE1:cccccccccccccccccccccccccc:e9020000005fc355e9932d0000,1FCD881:cccccccccccccccccccc:4889e54157e96be3fdff"
+    }
+  ]
+}
